@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Explain My Life</string>
+
+    <!-- Main Screen -->
+    <string name="btn_scan_document">Scan Document</string>
+    <string name="btn_upload_from_gallery">Upload from Gallery</string>
+    <string name="btn_upload_file">Upload File</string>
+    <string name="subtitle_camera_gallery_pdf">Take a photo, select from gallery, or upload a file</string>
+    <string name="title_processing">Processing...</string>
+    <string name="subtitle_processing">Extracting text and analyzing...</string>
+
+    <!-- Result Screen -->
+    <string name="title_results">Analysis Results</string>
+    <string name="label_category">Category</string>
+    <string name="label_transcription">Transcription</string>
+    <string name="label_description">Description</string>
+    <string name="label_summary">Summary</string>
+    <string name="label_confidence">Confidence</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_new_scan">New Scan</string>
+
+    <!-- Errors -->
+    <string name="error_general">An error occurred</string>
+    <string name="error_no_text_found">No text could be extracted from the image</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_camera">Cannot access camera</string>
+    <string name="error_file_picker">Cannot access files</string>
+    <string name="error_unsupported_file">Unsupported file type</string>
+    <string name="error_ocr_failed">OCR processing failed</string>
+    <string name="error_api_failed">AI analysis failed</string>
+
+    <!-- Permission Rationale -->
+    <string name="permission_camera_rationale">Camera access is needed to take photos of documents</string>
+    <string name="permission_storage_rationale">Storage access is needed to select images and files</string>
+    <string name="permission_settings_button">Open Settings</string>
+    <string name="permission_denied_message">Permission denied. Please enable it in settings.</string>
+
+    <!-- Categories -->
+    <string name="category_bill">Bill</string>
+    <string name="category_legal">Legal</string>
+    <string name="category_medical">Medical</string>
+    <string name="category_music">Music</string>
+    <string name="category_other">Other</string>
+
+    <!-- File Types -->
+    <string name="file_type_images">Images</string>
+    <string name="file_type_pdf">PDF Documents</string>
+    <string name="supported_file_types">*.jpg, *.png, *.pdf</string>
+</resources>

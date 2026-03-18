@@ -1,0 +1,8 @@
+package com.example.explainmylife.data.services
+
+object OpenRouterConfig {
+    const val BASE_URL = "https://openrouter.ai/api/v1"
+    const val API_KEY = "your-api-key-here" // Replace with actual API key
+    const val MODEL = "anthropic/claude-3-haiku"
+    const val APP_NAME = "Explain My Life"
+}
